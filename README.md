@@ -21,3 +21,6 @@
 Кнопки «Сохранить»/«Загрузить» (меню «Файл», Ctrl+S / Ctrl+O) работают с папкой `data`
 рядом с исполняемым файлом: `authors.txt`, `publications.txt`, `contracts.txt`.
 Если папка уже есть, данные подгружаются при запуске.
+
+## SonarQube
+Ссылка на [SonarCloud проекта](https://sonarcloud.io/project/configuration?id=faddaf18_PublishingHouse)

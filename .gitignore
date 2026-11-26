@@ -2,3 +2,10 @@ build/
 build-*/
 *.user
 /PublishingHouse.slnx
+/PublishingHouse.pro
+/PublishingHouse.qtvscr
+/PublishingHouse.vcxproj
+/PublishingHouse.vcxproj.filters
+/.vs/PublishingHouse.slnx
+/debug
+/release
